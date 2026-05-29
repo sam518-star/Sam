@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sam's Opinion Survey</title>
+<style>
+body{
+font-family:Arial;
+background:#ffe6f0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.1);
+max-width:500px;
+}
+
+button{
+display:block;
+width:100%;
+margin:10px 0;
+padding:15px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>🚨 Sam's Opinion Survey 🚨</h1>
+
+<p><b>Question 1:</b></p>
+
+<p>What do you think of Nithesh? 😌</p>
+
+<button onclick="answer('❤️ Cute')">❤️ Cute</button>
+
+<button onclick="answer('😊 Nice guy')">😊 Nice guy</button>
+
+<button onclick="answer('😂 Professional headache')">😂 Professional headache</button>
+
+<button onclick="answer('🤔 Still investigating')">🤔 Still investigating</button>
+</div>
+
+<script>
+function answer(option){
+document.body.innerHTML=`
+<div style="text-align:center;padding:50px;">
+<h1>📨 Response Received</h1>
+<p>You selected:</p>
+<h2>${option}</h2>
+<p>Thank you Sam 😌❤️</p>
+<p>Your response has been recorded by the National Institute of Nithesh's Feelings.</p>
+</div>
+`;
+}
+</script>
+
+</body>
+</html>
